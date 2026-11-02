@@ -1,0 +1,4 @@
+# AWS IoT Device SDK v1 for Python. Note: v1 is in maintenance; new work should
+# use awsiotsdk (v2). Kept here because that is what this prototype was built
+# and demonstrated against.
+AWSIoTPythonSDK>=1.5.2
