@@ -101,7 +101,7 @@ Worth being explicit about what this prototype is not:
 
 ```bash
 pip install -r requirements-dev.txt
-pytest tests -v
+python -m pytest tests -v
 ```
 
 Tests and a compile check run on every push via GitHub Actions. The tests stub
